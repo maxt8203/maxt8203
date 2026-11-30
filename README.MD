@@ -6,13 +6,6 @@ Leadership and problem-solving skills developed through owning solution design a
 
 Currently based in Exeter, UK
 
-## Skills
-
-- **Technical**: Python, Azure Functions, Google AppSheet, REST & GraphQL APIs, GitHub Actions (CI/CD)
-- **AI**: LLM integration via Microsoft Foundry; prompt engineering, MCP, Claude Skills & connectors
-- **Data**: Proficient in Pandas, Excel, and SQL querying, filtering, transforming, and schema design
-- **Security & Ops**: PII handling, API key management, encryption, access permissions, logging & alerting
-
 ## Featured: [agent-lanes](https://github.com/maxt8203/agent-lanes)
 
 **Run a team of Claude Code agents on one project, with the rules enforced in code rather than just written in prompts.**
@@ -28,6 +21,13 @@ Currently based in Exeter, UK
 - **Built to last:** no dependencies (standard-library Python + Bash), 19 automated tests, CI on macOS and Linux
 
 `Python` · `Claude Code hooks & subagents` · `Bash` · `GitHub Actions`
+
+## Skills
+
+- **Technical**: Python, Azure Functions, Google AppSheet, REST & GraphQL APIs, GitHub Actions (CI/CD)
+- **AI**: LLM integration via Microsoft Foundry; prompt engineering, MCP, Claude Skills & connectors
+- **Data**: Proficient in Pandas, Excel, and SQL querying, filtering, transforming, and schema design
+- **Security & Ops**: PII handling, API key management, encryption, access permissions, logging & alerting
 
 ## Side projects
 
