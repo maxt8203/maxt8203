@@ -40,6 +40,6 @@ Currently based in Exeter, UK
 - **Co-built an automation** connecting HR, payroll & nursery management platforms for a 2,000+ employee company, saving them around 210 hours of manual work per month (Python, APIs, Azure Functions)
 - **Own design and build** of a quoting system for a window installer, replacing slow manual pricing (5 sales forms, Python pricing engine, CRM link); wrote the product spec (34 requirements, 25 user stories)
 - **Built first solo automation** within 3 months of joining: cut a maintenance firm's duplicate job documents 10x+ via automatic filtering (BigChange API, Azure Functions, Python)
-- **GitHub contribution graph**: 
+- **GitHub contribution graph**: <img width="100%" alt="2026 GitHub contributions" src="2026 GitHub contributions" />
 
 ## [LinkedIn page (contact details)](https://www.linkedin.com/in/maxtanner4)
